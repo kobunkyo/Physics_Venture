@@ -1,0 +1,38 @@
+{
+    "dialogue": [
+        {
+            "speaker": "Prof. Andrew",
+            "text": "Hari ini, saya mau mengingatkan kembali tentang Hukum Newton dan gaya gesek kembali."
+        },
+        {
+            "speaker": "Gilbert",
+            "text": "Baik, Prof."
+        },
+        {
+            "speaker": "Prof. Andrew",
+            "text": "Seperti yang kamu ingat, gaya gesek akan berlawanan dengan gaya yang kita berikan. Gaya yang kita berikan akan menjadi berkurang sebanyak gaya gesek yang ada."
+        },
+        {
+            "speaker": "Prof. Andrew",
+            "text": "Untuk membuat benda bergerak, gaya yang kita berikan harus lebih besar dari gaya gesek."
+        },
+        {
+            "speaker": "Gilbert",
+            "text": "Itu saja Prof?"
+        },
+        {
+            "speaker": "Prof. Andrew",
+            "text": "Ya, itu saja."
+        },
+        {
+            "speaker": "Gilbert",
+            "text": "Baik, Prof. Aku cukup paham."
+        },
+        {
+            "speaker": "Prof. Andrew",
+            "text": "Kabarnya, Uncle Tom sedang memindahkan barang-barangnya.",
+            "remove_achived_event": ["Trivia", "Quest_2"],
+            "add_achived_event": ["Go_To_Town", "Quest_3", "Town"]
+        }
+    ]
+}

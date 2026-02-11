@@ -1,0 +1,26 @@
+{
+    "dialogue": [
+        {
+            "speaker": "Ivy",
+            "text": "Terima kasih, ya. Sekarang Ibu bisa membuat arang."
+        },
+        {
+            "speaker": "Gilbert",
+            "text": "Memang arang mahal ya, Bu?"
+        },
+        {
+            "speaker": "Ivy",
+            "text": "Mungkin belum mahal pada tahun ini. Jika Andrew bisa membuat mesin itu, Ibu yakin harga arang akan melambung karena kebutuhan untuk bahan bakar."
+        },
+        {
+            "speaker": "Ivy",
+            "text": "Sekarang kita pulang ke rumah, lalu kamu bantu Ibu untuk buat arang dan berikan arangnya kepada Andrew."
+        },
+        {
+            "speaker": "Gilbert",
+            "text": "Baik!",
+            "add_achived_event": ["Quest_4", "Go_To_Home"],
+            "remove_achived_event": ["Quest_3", "Go_To_Town"]
+        }
+    ]
+}

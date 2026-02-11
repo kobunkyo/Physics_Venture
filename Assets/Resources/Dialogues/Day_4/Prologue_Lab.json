@@ -1,0 +1,10 @@
+{
+    "dialogue": [
+        {
+            "speaker": "Gilbert",
+            "text": "*Cuacanya memang kurang bagus. Kira-kira tugas apa yang akan diberikan oleh Prof. Andrew ya?",
+            "add_achived_event": ["Trivia", "Quest_2"],
+            "remove_achived_event": ["Go_To_Lab", "Quest_1"]
+        }
+    ]
+}

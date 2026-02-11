@@ -1,0 +1,27 @@
+{
+    "dialogue": [
+        {
+            "speaker": "Gilbert",
+            "text": "Aduh, kesiangan lagi bangunnya. Aku harus cepat!",
+            "remove_achived_event": ["Go_To_Lab", "Go_To_Home", "Go_To_Town", "Block_To_Town", "Trivia"]
+        },
+        {
+            "speaker": "Thomas",
+            "text": "Gilbert, ayah akan pergi ke laboratorium. Cepat turun dan sarapan."
+        },
+        {
+            "speaker": "Gilbert",
+            "text": "Iya, sebentar!"
+        },
+        {
+            "speaker": "Thomas",
+            "text": "Cepat ya, kalau tidak kita bisa terlambat"
+        },
+        {
+            "speaker": "Gilbert",
+            "text": "Iya, iya!",
+            "add_achived_event": ["Block_To_Town", "Quest_1"]
+        
+        }
+    ]
+}

@@ -1,0 +1,13 @@
+{
+    "dialogue": [
+        {
+            "speaker": "Prof. Andrew",
+            "text": "Terima kasih sudah membantuku, Gilbert."
+        },
+        {
+            "speaker": "Prof. Andrew",
+            "image": "Images/mesin_uap",
+            "text": "Dengan prototype ini, aku bisa membuat yang mesin lebih besar sehingga dapat berguna bagi warga."
+        }
+    ]
+}

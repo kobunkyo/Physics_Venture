@@ -1,0 +1,31 @@
+{
+    "dialogue": [
+        {
+            "speaker": "Ivy",
+            "text": "Wah, kamu keren banget Gilbert!",
+            "add_achived_event": "Go_Home"
+        },
+        {
+            "speaker": "Ivy",
+            "text": "Kamu bisa membuat alternatif dari timbangan dengan jungkat-jungkit."
+        },
+        {
+            "speaker": "Gilbert",
+            "text": "Iya, Ibu. Aku hanya memanfaatkan beberapa properti dan prinsip dari fisika sederhana"
+        },
+        {
+            "speaker": "Gilbert",
+            "text": "Meskipun ini hanya menghasilkan estimasi, tapi hasilnya tidak akan jauh berbeda."
+        },
+        {
+            "speaker": "Ivy",
+            "text": "Yang penting kamu sudah bantu. Perkejaan pedangang juga jadi tidak lama"
+        },
+        {
+            "speaker": "Gilbert",
+            "text": "Kalau begitu aku pulang dulu ya!",
+            "add_achived_event": ["Quest_4", "Go_To_Home"],
+            "remove_achived_event": ["Quest_3", "Go_To_Town"]
+        }
+    ]
+}

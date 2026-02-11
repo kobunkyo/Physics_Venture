@@ -1,0 +1,14 @@
+{
+    "dialogue": [
+        {
+            "speaker": "Gilbert",
+            "text": "*Aku tidak tau hari ini akan mendapatkan tugas apa.",
+            "remove_achived_event": ["Go_To_Lab", "Go_To_Home", "Go_To_Town", "Block_To_Town", "Trivia"]
+        },
+        {
+            "speaker": "Gilbert",
+            "text": "*Tidak masalah, aku tetap semangat dalam menjalankan tugas-tugas dari Prof. Andrew!",
+            "add_achived_event": ["Block_To_Town", "Quest_1"]
+        }
+    ]
+}

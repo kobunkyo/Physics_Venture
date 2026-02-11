@@ -1,0 +1,63 @@
+{
+    "dialogue": [
+        {
+            "speaker": "Gilbert",
+            "text": "Uncle Tom! Halo!",
+            "add_achived_event": ["Idle_Quest"]
+        },
+        {
+            "speaker": "Uncle Tom",
+            "text": "Halo, halo. Kamu lagi ngapain?"
+        },
+        {
+            "speaker": "Gilbert",
+            "text": "Aku sedang jalan-jalan aja. Uncle sepertinya lagi sibuk ya?"
+        },
+        {
+            "speaker": "Uncle Tom",
+            "text": "Iya. Aku sedang angkat barang-barang ini ke gerobak dan tiba-tiba pinggangku sakit."
+        },
+        {
+            "speaker": "Gilbert",
+            "text": "Mungkin aku bisa bantu agar meringankan beban kerja Uncle."
+        },
+        {
+            "speaker": "Uncle Tom",
+            "text": "Kamu bisa?"
+        },
+        {
+            "speaker": "Gilbert",
+            "text": "Ya, aku bisa. Uncle ada 2 katrolkan?"
+        },
+        {
+            "speaker": "Uncle Tom",
+            "text": "Ada, untuk apa?"
+        },
+        {
+            "speaker": "Gilbert",
+            "text": "Aku akan buat sistem katrol ganda agar beban kerja Uncle 2 kali lebih ringan dari biasanya."
+        },
+        {
+            "speaker": "Uncle Tom",
+            "text": "Uncle juga penah dengar, tapi tidak tahu bagaimana cara membuatnya."
+        },
+        {
+            "speaker": "Gilbert",
+            "text": "Tenang Uncle. Ini sudah jadi. Tidak pasang lalu aku akan bantu Uncle memindahkan barang-barang itu."
+        },
+        {
+            "speaker": "Uncle Tom",
+            "text": "Baiklah, barang-barang ini sudah siap. Apa kamu siap membantu memindahkan barang ini?",
+            "options": [
+                {
+                    "text": "Aku mau berkeliling dulu",
+                    "next": ""
+                },
+                {
+                    "text": "Aku siap!",
+                    "quest": "Quests/Day_6_Quest"
+                }
+            ]
+        }
+    ]
+}

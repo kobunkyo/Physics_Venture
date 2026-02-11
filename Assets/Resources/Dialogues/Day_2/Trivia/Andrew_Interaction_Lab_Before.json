@@ -1,0 +1,34 @@
+{
+    "dialogue": [
+        {
+            "speaker": "Prof. Andrew",
+            "text": "Hari ini, saya mau mengingatkan kembali tentang Hukum Newton dan gaya gesek."
+        },
+        {
+            "speaker": "Gilbert",
+            "text": "Baik, Prof."
+        },
+        {
+            "speaker": "Prof. Andrew",
+            "text": "Gaya gesek adalah hasil dari perhitungan gaya normal dikalikan dengan koefisien gesek. Koefisien gesek berbeda setiap permukaannya. Semakin licin permukaan, koefisien geseknya semakin kecil atau mendekati nol. Dan sebaliknya."
+        },
+        {
+            "speaker": "Gilbert",
+            "text": "Gaya normal itu apa?"
+        },
+        {
+            "speaker": "Prof. Andrew",
+            "text": "Gaya normal adalah berat tapi arahnya ke atas. Berat yang dimaksud adalah massa dikalikan dengan percepatan gravitasi."
+        },
+        {
+            "speaker": "Gilbert",
+            "text": "Baik, Prof. Aku cukup paham."
+        },
+        {
+            "speaker": "Prof. Andrew",
+            "text": "Aku dengar, Ibunya sedang mencari kayu. Mungkin kamu bisa membantunya.",
+            "remove_achived_event": ["Trivia", "Quest_2"],
+            "add_achived_event": ["Go_To_Town", "Quest_3", "Town"]
+        }
+    ]
+}

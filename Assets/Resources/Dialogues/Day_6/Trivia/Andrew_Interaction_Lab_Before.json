@@ -1,0 +1,42 @@
+{
+    "dialogue": [
+        {
+            "speaker": "Prof. Andrew",
+            "text": "Hari ini, saya mau bahas sedikit tentang katrol."
+        },
+        {
+            "speaker": "Gilbert",
+            "text": "Kenapa katrol Prof?"
+        },
+        {
+            "speaker": "Prof. Andrew",
+            "text": "Katrol itu sebuah sistem yang sangat berguna. Bahkan kita sudah mengenal katrol dengan sistem ganda."
+        },
+        {
+            "speaker": "Gilbert",
+            "text": "Apakah ada konsep fisikanya Prof?"
+        },
+        {
+            "speaker": "Prof. Andrew",
+            "text": "Tentu ada. Bahkan katrol dengan sistem ganda memiliki kelebihan dan kekurangan"
+        },
+        {
+            "speaker": "Prof. Andrew",
+            "text": "Katrol ganda biasanya akan mengurangi beban sebesar setengah dari benda yang ingin kita angkat. Itu salah satu kelebihannya."
+        },
+        {
+            "speaker": "Prof. Andrew",
+            "text": "Meskipun memiliki kelebihan dalam mengurangi beban, tali untuk menarik beban itu juga harus lebih panjang dua kali lipatnya."
+        },
+        {
+            "speaker": "Gilbert",
+            "text": "Baik, Prof. Saya mengerti"
+        },
+        {
+            "speaker": "Prof. Andrew",
+            "text": "Aku dengar-dengar, Uncle Tom sedang memindahkan barang untuk dijual. Kamu boleh bantu dia.",
+            "remove_achived_event": ["Trivia", "Quest_2"],
+            "add_achived_event": ["Go_To_Town", "Quest_3", "Town"]
+        }
+    ]
+}

@@ -1,0 +1,20 @@
+{
+    "quest_type": "seesaw",
+    "quest_list": [
+        {
+            "title": "Buatlah papan lebih berat ke kanan",
+            "condition": {
+                "type": "direction",
+                "operator": ">",
+                "value": 0
+            }
+        }
+    ],
+    "objects": [ "Rock10Kg", "Rock20Kg", "Rock30Kg", "Rock30Kg", "Rock5Kg", "Rock40Kg", "Rock5Kg" ],
+    "predefine_objects": ["Gilbert", "TREE"],
+    "hint": "Ingatlah prinsip dari kesetimbangan, yaitu massa dan jarak terhadap titik tumpu dari benda A akan berpengaruh dengan massa dan jarak terhadap titik tumpu dari benda B (M1 x L1 = M2 x L2). Jika papan seimbang, total nilai massa dikali panjang benda A ke titik tumpu akan sama dengan total nilai massa dikali panjang benda B ke titik tumpu",
+    "result": {
+        "remove_achived_event": ["Idle_Quest"],
+        "play_dialogue": "Dialogues/Day_4/Go_To_Town/Bibi_Interaction_Town_After"
+    }
+}

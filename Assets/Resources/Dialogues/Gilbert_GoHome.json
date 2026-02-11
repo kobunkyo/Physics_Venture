@@ -1,0 +1,16 @@
+{
+    "dialogue": [
+        {
+            "speaker": "Gilbert",
+            "text": "*Saatnya istirahat."
+        },
+        {
+            "speaker": "Gilbert",
+            "text": "*Besok aku akan bertanya tentang mesin itu lagi.",
+            "remove_achived_event": ["Quest_4"]
+        },
+        {
+            "end_of_day": true
+        }
+    ]
+}

@@ -1,0 +1,36 @@
+{
+    "quest_type": "cart",
+    "quest_list": [
+        {
+            "title": "Buat gerobak mencapai kapasitas maksimumnya, yaitu 30Kg",
+            "condition": {
+                "type": "mass",
+                "operator": "==",
+                "value": 30.00
+            }
+        },
+        {
+            "title": "Tambahkan Arah jika gerobak di dorong",
+            "condition": {
+                "type": "objects",
+                "operator": "includes",
+                "value_array": ["Force (Right)"]
+            }
+        },
+        {
+            "title": "Gambarkan arah gaya geseknya",
+            "condition": {
+                "type": "objects",
+                "operator": "includes",
+                "value_array": ["Friction (Left)"]
+            }
+        }
+    ],
+    "objects": [ "Box", "Box", "Box", "Barrel", "Barrel", "Barrel", "ForceToRight", "ForceToLeft", "FrictionRight", "FrictionLeft"],
+    "predefine_objects": [],
+    "hint": "Gaya gesek akan berlawanan dengan gaya yang kita berikan. Ingat bahwa berat merupakan hasil dari massa dikali dengan gravitasi atau bisa diformulakan W = m x g. Kita dapat berasumsi bahwa g bernilai 10 meter per sekon kuadrat (g = 10 m/s^2).",
+    "result": {
+        "remove_achived_event": ["Idle_Quest"],
+        "play_dialogue": "Dialogues/Day_1/Go_To_Town/Bibi_Interaction_Town_After"
+    }
+}

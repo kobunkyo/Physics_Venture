@@ -1,0 +1,154 @@
+{
+    "days_modifier": [
+        {
+            "days": 1,
+            "starter_dialogue": "Dialogues/Day_1/Prologue_House",
+            "spawn_scene": "ThomasHouse",
+            "spawn_location": { "x": -2.088, "y": 0.147 },
+            "ongoing_quest": [
+                {
+                    "event": ["Quest_1"],
+                    "title": "Pamitan dengan ayah"
+                },
+                {
+                    "event": ["Quest_2"],
+                    "title": "Pergi ke lab dan berbicara dengan Prof. Andrew"
+                },
+                {
+                    "event": ["Quest_3"],
+                    "title": "Membantu Bibi Aunnt"
+                },
+                {
+                    "event": ["Quest_4"],
+                    "title": "Pulang ke rumah"
+                }
+            ]
+        },
+        {
+            "days": 2,
+            "starter_dialogue": "Dialogues/Day_2/Prologue_House",
+            "spawn_scene": "ThomasHouse",
+            "spawn_location": { "x": -2.088, "y": 0.147 },
+            "ongoing_quest": [
+                {
+                    "event": ["Quest_1"],
+                    "title": "Pamitan dengan ayah"
+                },
+                {
+                    "event": ["Quest_2"],
+                    "title": "Pergi ke lab dan berbicara dengan Prof. Andrew"
+                },
+                {
+                    "event": ["Quest_3"],
+                    "title": "Membantu Ibu membawa kayu"
+                },
+                {
+                    "event": ["Quest_4"],
+                    "title": "Pulang ke rumah"
+                }
+            ]
+        },
+        {
+            "days": 3,
+            "starter_dialogue": "Dialogues/Day_3/Prologue_House",
+            "spawn_scene": "ThomasHouse",
+            "spawn_location": { "x": -2.088, "y": 0.147 },
+            "ongoing_quest": [
+                {
+                    "event": ["Quest_1"],
+                    "title": "Pamitan dengan ayah"
+                },
+                {
+                    "event": ["Quest_2"],
+                    "title": "Pergi ke lab dan berbicara dengan Prof. Andrew"
+                },
+                {
+                    "event": ["Quest_3"],
+                    "title": "Membantu Uncle Tom di kebun"
+                },
+                {
+                    "event": ["Quest_4"],
+                    "title": "Pulang ke rumah"
+                }
+            ]
+        },
+        {
+            "days": 4,
+            "starter_dialogue": "Dialogues/Day_4/Prologue_House",
+            "spawn_scene": "ThomasHouse",
+            "spawn_location": { "x": -2.088, "y": 0.147 },
+            "ongoing_quest": [
+                {
+                    "event": ["Quest_1"],
+                    "title": "Pamitan dengan ayah"
+                },
+                {
+                    "event": ["Quest_2"],
+                    "title": "Pergi ke lab dan berbicara dengan Prof. Andrew"
+                },
+                {
+                    "event": ["Quest_3"],
+                    "title": "Mencari Bibi Aunnt"
+                },
+                {
+                    "event": ["Quest_4"],
+                    "title": "Pulang ke rumah"
+                }
+            ]
+        },
+        {
+            "days": 5,
+            "starter_dialogue": "Dialogues/Day_5/Prologue_House",
+            "spawn_scene": "ThomasHouse",
+            "spawn_location": { "x": -2.088, "y": 0.147 },
+            "ongoing_quest": [
+                {
+                    "event": ["Quest_1"],
+                    "title": "Pamitan dengan ayah"
+                },
+                {
+                    "event": ["Quest_2"],
+                    "title": "Pergi ke lab dan berbicara dengan Prof. Andrew"
+                },
+                {
+                    "event": ["Quest_3"],
+                    "title": "Membantu Ibu di toko"
+                },
+                {
+                    "event": ["Quest_4"],
+                    "title": "Pulang ke rumah"
+                }
+            ]
+        },
+        {
+            "days": 6,
+            "starter_dialogue": "Dialogues/Day_6/Prologue_House",
+            "spawn_scene": "ThomasHouse",
+            "spawn_location": { "x": -2.088, "y": 0.147 },
+            "ongoing_quest": [
+                {
+                    "event": ["Quest_1"],
+                    "title": "Pamitan dengan ayah"
+                },
+                {
+                    "event": ["Quest_2"],
+                    "title": "Pergi ke lab dan berbicara dengan Prof. Andrew"
+                },
+                {
+                    "event": ["Quest_3"],
+                    "title": "Membantu Uncle Tom memindahkan barang"
+                },
+                {
+                    "event": ["Quest_4"],
+                    "title": "Pulang ke rumah"
+                }
+            ]
+        },
+        {
+            "days": 7,
+            "starter_dialogue": "Dialogues/Epilogue/Epilogue_House",
+            "spawn_scene": "ThomasHouseEpilogue",
+            "spawn_location": { "x": -0.63, "y": -0.643 }
+        }
+    ]
+}

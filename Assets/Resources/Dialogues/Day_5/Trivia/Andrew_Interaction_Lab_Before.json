@@ -1,0 +1,34 @@
+{
+    "dialogue": [
+        {
+            "speaker": "Prof. Andrew",
+            "text": "Hari ini, saya ingin mengingatkan kembali tentang konsep kesetimbangan atau keseimbangan lagi."
+        },
+        {
+            "speaker": "Prof. Andrew",
+            "text": "Dengan konsep ini, kamu sebenarnya bisa membuat sebuah timbangan alternatif. Meskipun tidak terlalu akurat, tapi ini jadi opsi yang bagus ketika kamu bingung saat timbangan rusak."
+        },
+        {
+            "speaker": "Gilbert",
+            "text": "Jadi, saya bisa pakai untuk menimbang orang? "
+        },
+        {
+            "speaker": "Prof. Andrew",
+            "text": "Tentu tidak dong. Untuk skala yang besar cukup sulit karena kita menggunakan konsep jungkat-jungkit."
+        },
+        {
+            "speaker": "Prof. Andrew",
+            "text": "Akan lebih mudah kalau kamu gunakan untuk timbangan benda karena skala yang kecil."
+        },
+        {
+            "speaker": "Gilbert",
+            "text": "Baik, Prof. Saya mengerti"
+        },
+        {
+            "speaker": "Prof. Andrew",
+            "text": "Aku dengar-dengar, toko dekat lab ini sedang rusak timbangannya dan orang yang membenarkannya juga sedang tidak ada.",
+            "remove_achived_event": ["Trivia", "Quest_2"],
+            "add_achived_event": ["Go_To_Town", "Quest_3", "Town"]
+        }
+    ]
+}

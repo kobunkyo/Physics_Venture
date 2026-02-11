@@ -1,0 +1,14 @@
+{
+    "dialogue": [
+        {
+            "speaker": "Bibi Aunnt",
+            "text": "Terima kasih ya! Kalau gak ada kamu, Bibi harus berjalan jauh ke tempat uncle Tom."
+        },
+        {
+            "speaker": "Gilbert",
+            "text": "Sama-sama, Bibi.",
+            "add_achived_event": ["Quest_4", "Go_To_Home"],
+            "remove_achived_event": ["Quest_3", "Go_To_Town"]
+        }
+    ]
+}

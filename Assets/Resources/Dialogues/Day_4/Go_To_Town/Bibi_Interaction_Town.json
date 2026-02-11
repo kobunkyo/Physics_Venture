@@ -1,0 +1,47 @@
+{
+    "dialogue": [
+        {
+            "speaker": "Bibi Aunnt",
+            "text": "Gilbert! Kebetulan sekali kamu datang.",
+            "add_achived_event": ["Idle_Quest"]
+        },
+        {
+            "speaker": "Gilbert",
+            "text": "Ada apa, Bibi?"
+        },
+        {
+            "speaker": "Bibi Aunnt",
+            "text": "Jemuran Bibi nyangkut dibatang pohon dan pohon itu tinggi sekali."
+        },
+        {
+            "speaker": "Gilbert",
+            "text": "Bibi ada tongkat panjang? Kalau ada, aku bisa bantu"
+        },
+        {
+            "speaker": "Bibi Aunnt",
+            "text": "Bibi ada tapi tidak sepanjang itu. Kamu bisa bantu?"
+        },
+        {
+            "speaker": "Gilbert",
+            "text": "Bisa."
+        },
+        {
+            "speaker": "Gilbert",
+            "text": "*Kalau begitu aku bisa memakai konsep jungkat-jungkit atau tuas yang disebutkan oleh Prof. Thomas."
+        },
+        {
+            "speaker": "Bibi",
+            "text": "Ayo, sebelum jemuran Bibi kotor",
+            "options": [
+                {
+                    "text": "Sebentar ya Bibi, aku ingin mencari sesuatu dulu",
+                    "next": ""
+                },
+                {
+                    "text": "Aku sudah siap!",
+                    "quest": "Quests/Day_4_Quest"
+                }
+            ]
+        }
+    ]
+}

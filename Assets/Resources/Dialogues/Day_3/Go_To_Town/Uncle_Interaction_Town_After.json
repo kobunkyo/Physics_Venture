@@ -1,0 +1,18 @@
+{
+    "dialogue": [
+        {
+            "speaker": "Uncle Tom",
+            "text": "Wah, sudah selesai. Kamu nanti ke rumah uncle ya!"
+        },
+        {
+            "speaker": "Gilbert",
+            "text": "Baik, Uncle! Pengaitnya gimana?"
+        },
+        {
+            "speaker": "Uncle Tom",
+            "text": "Oiya, itu sekalian pas kamu ke rumah ya.",
+            "add_achived_event": ["Quest_4", "Go_To_Home"],
+            "remove_achived_event": ["Quest_3", "Go_To_Town"]
+        }
+    ]
+}

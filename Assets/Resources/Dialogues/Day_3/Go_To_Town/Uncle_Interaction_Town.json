@@ -1,0 +1,43 @@
+{
+    "dialogue": [
+        {
+            "speaker": "Gilbert",
+            "text": "Halo, Uncle.",
+            "add_achived_event": ["Idle_Quest"]
+        },
+        {
+            "speaker": "Uncle Tom",
+            "text": "Halo, Gilbert. Tumben kamu kesini."
+        },
+        {
+            "speaker": "Gilbert",
+            "text": "Tadi, Bibi cari Uncle. Katanya, Uncle lama sekali."
+        },
+        {
+            "speaker": "Uncle Tom",
+            "text": "Oiya, nih. Uncle butuh bantuan untuk membuat gerobak ini bergerak."
+        },
+        {
+            "speaker": "Gilbert",
+            "text": "Boleh, Uncle. Satu lagi, Prof. Andrew minta seperti pengait."
+        },
+        {
+            "speaker": "Uncle Tom",
+            "text": "Oh, baiklah. Nanti setelah selesai akan Uncle kasih."
+        },
+        {
+            "speaker": "Uncle Tom",
+            "text": "Kamu siap bantu?",
+            "options": [
+                {
+                    "text": "Aku mau keliling dulu sebentar",
+                    "next": ""
+                },
+                {
+                    "text": "Siap!",
+                    "quest": "Quests/Day_3_Quest"
+                }
+            ]
+        }
+    ]
+}

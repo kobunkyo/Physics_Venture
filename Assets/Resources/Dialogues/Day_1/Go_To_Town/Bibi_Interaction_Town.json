@@ -1,0 +1,43 @@
+{
+    "dialogue": [
+        {
+            "speaker": "Bibi Aunnt",
+            "text": "Hai, Gilbert! Kamu ngapain?"
+        },
+        {
+            "speaker": "Gilbert",
+            "text": "Aku sedang jalan-jalan untuk mencari Bibi."
+        },
+        {
+            "speaker": "Bibi Aunnt",
+            "text": "Oh, pasti kamu disuruh Andrew ya."
+        },
+        {
+            "speaker": "Gilbert",
+            "text": "Kok Bibi bisa tau?"
+        },
+        {
+            "speaker": "Bibi Aunnt",
+            "text": "Minggu lalu, Bibi berjanji ke Andrew kalau akan memberikan semacam silinder."
+        },
+        {
+            "speaker": "Gilbert",
+            "text": "Oh begitu, kalau gitu apa yang bisa aku bantu?"
+        },
+        {
+            "speaker": "Bibi Aunnt",
+            "text": "Kamu cukup bantu bibi memindahkan kotak-kotak ini ke gerobak agar gerobaknya bisa jalan. Bagaimana?",
+            "add_achived_event": ["Idle_Quest"],
+            "options": [
+                {
+                    "text": "Aku mau jalan-jalan dulu, nanti aku kembali lagi ya!",
+                    "next": ""
+                },
+                {
+                    "text": "Siap, aku akan memindahkan kotak-kotak itu!",
+                    "quest": "Quests/Day_1_Quest"
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,44 @@
+{
+    "dialogue": [
+        {
+            "speaker": "Alice",
+            "text": "Hello! How are you today?"
+        },
+        {
+            "speaker": "Bob",
+            "text": "I'm doing well, thank you! And you?",
+            "image": "Images/painting_1",
+            "set_time": 1
+        },
+        {
+            "speaker": "Alice",
+            "text": "I'm great, thanks for asking!",
+            "options": [
+                {
+                    "text": "That's good to hear.",
+                    "next": "Dialogues/TestDialogue2"
+                },
+                {
+                    "text": "What have you been up to?",
+                    "next": ""
+                },
+                {
+                    "text": "start test quest",
+                    "quest": "Quests/Test"
+                },
+                {
+                    "text": "Quest day 4",
+                    "quest": "Quests/Day_4_Quest"
+                },
+                {
+                    "text": "Quest day 5",
+                    "quest": "Quests/Day_5_Quest"
+                },
+                {
+                    "text": "Quest day 6",
+                    "quest": "Quests/Day_6_Quest"
+                }
+            ]
+        }
+    ]
+}

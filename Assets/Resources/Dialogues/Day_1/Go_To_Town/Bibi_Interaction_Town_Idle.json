@@ -1,0 +1,19 @@
+{
+    "dialogue": [
+        {
+            "speaker": "Bibi Aunnt",
+            "text": "Kamu cukup bantu bibi memindahkan kotak-kotak ini ke gerobak agar gerobaknya bisa jalan. Bagaimana?",
+            "options": [
+                {
+                    "text": "Aku mau jalan-jalan dulu, nanti aku kembali lagi ya!",
+                    "next": ""
+                },
+                {
+                    "text": "Siap, aku akan memindahkan kotak-kotak itu!",
+                    "quest": "Quests/Day_1_Quest"
+                    
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,18 @@
+{
+    "dialogue": [
+        {
+            "speaker": "Uncle Tom",
+            "text": "Kamu siap bantu?",
+            "options": [
+                {
+                    "text": "...",
+                    "next": ""
+                },
+                {
+                    "text": "Siap!",
+                    "quest": "Quests/Day_3_Quest"
+                }
+            ]
+        }
+    ]
+}

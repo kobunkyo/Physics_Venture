@@ -1,0 +1,14 @@
+{
+    "dialogue": [
+        {
+            "speaker": "Gilbert",
+            "text": "Sekarang aku akan mencari Uncle Tom"
+        },
+        {
+            "speaker": "Gilbert",
+            "text": "Ibu bilang di ada di kebunnya.",
+            "remove_achived_event": ["Town"],
+            "set_time": 1
+        }
+    ]
+}

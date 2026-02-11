@@ -1,0 +1,18 @@
+{
+    "dialogue": [
+        {
+            "speaker": "Ivy",
+            "text": "Kalau begitu, kamu sudah siap?",
+            "options": [
+                {
+                    "text": "Aku mau berkeliling dulu Bu.",
+                    "next": ""
+                },
+                {
+                    "text": "Ayo kita pindahkan kayu-kayu itu!",
+                    "quest": "Quests/Day_2_Quest"
+                }
+            ]
+        }
+    ]
+}

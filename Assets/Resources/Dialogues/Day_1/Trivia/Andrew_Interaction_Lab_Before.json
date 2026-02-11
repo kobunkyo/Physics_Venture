@@ -1,0 +1,30 @@
+{
+    "dialogue": [
+        {
+            "speaker": "Prof. Andrew",
+            "text": "Hari ini, kita akan belajar terlebih dahulu tentang konsep dari Hukum Newton."
+        },
+        {
+            "speaker": "Gilbert",
+            "text": "Baik, Prof."
+        },
+        {
+            "speaker": "Prof. Andrew",
+            "text": "Coba kamu jawab pertanyaan ini dengan apa yang sudah kamu pelajari."
+        },
+        {
+            "speaker":"Prof. Andrew",
+            "text": "Jika benda bergerak maju secara tetap, misalnya kecepatan 20Km/h, apakah benda itu memiliki nilai percepatan?",
+            "options": [
+                {
+                    "text": "Percepatan/akselerasinya tentu saja tidak ada.",
+                    "next": "Dialogues/Day_1/Trivia/Andrew_Interaction_Lab_Trivia_1"
+                },
+                {
+                    "text": "Nol karena kalau ada percepatan/akselerasi pasti kecepatannya akan berubah.",
+                    "next": "Dialogues/Day_1/Trivia/Andrew_Interaction_Lab_Trivia_1"
+                }
+            ]
+        }
+    ]
+}

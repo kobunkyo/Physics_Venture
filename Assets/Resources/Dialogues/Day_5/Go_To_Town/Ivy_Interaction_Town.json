@@ -1,0 +1,47 @@
+{
+    "dialogue": [
+        {
+            "speaker": "Gilbert",
+            "text": "Ibu sedang apa?",
+            "add_achived_event": ["Idle_Quest"]
+        },
+        {
+            "speaker": "Ivy",
+            "text": "Sedang menunggu barang Ibu ditimbang. Sepertinya timbangannya sedang tidak berkerja dengan baik."
+        },
+        {
+            "speaker": "Gilbert",
+            "text": "Oh, mungkin aku bisa membantu dengan konsep yang sudah ku pelajari."
+        },
+        {
+            "speaker": "Ivy",
+            "text": "Wah, bagus sekali. Kamu bisa bantu sekarang?"
+        },
+        {
+            "speaker": "Gilbert",
+            "text": "Bisa, Bu. Aku butuh papan dengan panjang 60 Cm untuk membuat sebuah jungkat-jungkit."
+        },
+        {
+            "speaker": "Ivy",
+            "text": "Penjual ini punya barang itu. Lalu apa lagi?"
+        },
+        {
+            "speaker": "Gilbert",
+            "text": "Aku butuh satu beban dengan berat 1Kg ya, Bu. Sepertinya barang yang Ibu belanjakan juga cukup berat."
+        },
+        {
+            "speaker": "Ivy",
+            "text": "Semua barangnya sudah ada. Kamu sudah siap untuk membantu?",
+            "options": [
+                {
+                    "text": "Aku ingin mengingat konsep itu dulu ya, Bu.",
+                    "next": ""
+                },
+                {
+                    "text": "Aku sudah siap!",
+                    "quest": "Quests/Day_5_Quest"
+                }
+            ]
+        }
+    ]
+}

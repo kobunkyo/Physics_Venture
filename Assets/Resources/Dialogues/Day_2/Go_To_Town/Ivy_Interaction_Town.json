@@ -1,0 +1,59 @@
+{
+    "dialogue": [
+        {
+            "speaker": "Ivy",
+            "text": "Kamu sedang apa disini?",
+            "add_achived_event": ["Idle_Quest"]
+        },
+        {
+            "speaker": "Gilbert",
+            "text": "Aku sedang mencari Ibu."
+        },
+        {
+            "speaker": "Ivy",
+            "text": "Kamu mau bantu Ibu untuk mengumpulkan kayu?"
+        },
+        {
+            "speaker": "Gilbert",
+            "text": "Iya!"
+        },
+        {
+            "speaker": "Ivy",
+            "text": "Kalau gitu, kamu cukup pindahkan kayu-kayu ini ke gerobak ya! Kalau sudah, Ibu akan memberikan kamu arang."
+        },
+        {
+            "speaker": "Gilbert",
+            "text": "Kenapa arang?"
+        },
+        {
+            "speaker": "Ivy",
+            "text": "Karena arang cukup bagus untuk percobaan kecil mesin uap."
+        },
+        {
+            "speaker": "Gilbert",
+            "text": "Kok Ibu tau hal itu?"
+        },
+        {
+            "speaker": "Ivy",
+            "text": "Andrew itu selalu minta arang, tapi dia tidak mau bantu. Ibu sudah bilang ke dia. Kalau kamu mau membantu Ibu pasti Ibu akan berikan."
+        },
+        {
+            "speaker": "Ivy",
+            "text": "Pada akhirnya dia tidak menjawab dan diam saja."
+        },
+        {
+            "speaker": "Ivy",
+            "text": "Kalau begitu, kamu sudah siap?",
+            "options": [
+                {
+                    "text": "Aku mau berkeliling dulu Bu.",
+                    "next": ""
+                },
+                {
+                    "text": "Ayo kita pindahkan kayu-kayu itu!",
+                    "quest": "Quests/Day_2_Quest"
+                }
+            ]
+        }
+    ]
+}

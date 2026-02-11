@@ -1,0 +1,14 @@
+{
+    "dialogue": [
+        {
+            "speaker": "Gilbert",
+            "text": "*Toko yang dibilang Prof. Andrew seharusnya dekat sekali dengan Lab"
+        },
+        {
+            "speaker": "Gilbert",
+            "text": "*Aku akan segera ke sana.",
+            "remove_achived_event": ["Town"],
+            "set_time": 1
+        }
+    ]
+}

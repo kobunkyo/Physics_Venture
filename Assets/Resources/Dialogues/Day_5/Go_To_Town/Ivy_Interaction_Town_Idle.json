@@ -1,0 +1,18 @@
+{
+    "dialogue": [
+        {
+            "speaker": "Ivy",
+            "text": "Semua barangnya sudah ada. Kamu sudah siap untuk membantu?",
+            "options": [
+                {
+                    "text": "Aku ingin mengingat konsep itu dulu ya, Bu.",
+                    "next": ""
+                },
+                {
+                    "text": "Aku sudah siap!",
+                    "quest": "Quests/Day_5_Quest"
+                }
+            ]
+        }
+    ]
+}

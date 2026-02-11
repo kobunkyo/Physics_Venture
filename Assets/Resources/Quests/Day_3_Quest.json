@@ -1,0 +1,36 @@
+{
+    "quest_type": "cart",
+    "quest_list": [
+        {
+            "title": "Buatlah gaya gesek pada gerobak menjadi 30N",
+            "condition": {
+                "type": "friction",
+                "operator": "==",
+                "value": 30
+            }
+        },
+        {
+            "title": "Buat total gaya yang diberikan agar gerobak dapat bergerak sebesar 10N",
+            "condition": {
+                "type": "force",
+                "operator": "==",
+                "value": 10
+            }
+        },
+        {
+            "title": "Masukan kontainer sesuai dengan kapasitasnya (20Kg)",
+            "condition": {
+                "type": "mass",
+                "operator": "<=",
+                "value": 20
+            }
+        }
+    ],
+    "objects": [ "Box", "Box", "Box", "Barrel", "Barrel", "Barrel", "ForceToLeft_10", "ForceToLeft_10", "ForceToLeft_20", "ForceToLeft_20", "ForceToLeft_30", "ForceToLeft_30"],
+    "predefine_objects": [],
+    "hint": "Uncle Tom meminta Gilbert untuk memasukkan kotak yang beratnya kurang dari 20Kg. Uncle Tom akan mendorong gerobaknya sendiri tanpa bantuan dari Gilbert. Karena cuaca hari tersebut sangat terik, kemampuan mendorong Uncle Tom berkurang drastis sebanyak 20N dari kekuatan puncaknya 60N.\n\n*Notes: Gaya gesek akan dihitung otomatis oleh sistem berdasarkan massa dari benda yang ditaruh di gerobak.",
+    "result": {
+        "remove_achived_event": ["Idle_Quest"],
+        "play_dialogue": "Dialogues/Day_3/Go_To_Town/Uncle_Interaction_Town_After"
+    }
+}

@@ -1,0 +1,26 @@
+{
+    "dialogue": [
+        {
+            "speaker": "Prof. Andrew",
+            "text": "Benar. Dalam teorinya, Hukum Newton 3 menyatakan bahwa akan ada aksi dan reaksi dari benda-benda tersebut kepada orang yang memberikan gaya/force"
+        },
+        {
+            "speaker": "Prof. Andrew",
+            "text": "Saya rasa sudah cukup. Tugasmu sekarang adalah membantu Bibi Aunnt. Saya dengar, dia ingin membawa kayu-kayu yang dipotong oleh Uncle Tom."
+        },
+        {
+            "speaker": "Gilbert",
+            "text": "Kenapa Prof bisa tau?"
+        },
+        {
+            "speaker": "Prof. Andrew",
+            "text": "Sebelum ke sini, saya dengar suara pohon tumbang kencang sekali dan saya periksa. Setelah berbincang-bincang, ternyata kayu-kayu diminta oleh Bibi Aunnt. Kalau gitu kamu bantu ya!"
+        },
+        {
+            "speaker": "Gilbert",
+            "text": "Baik, Prof!",
+            "remove_achived_event": ["Trivia", "Quest_2"],
+            "add_achived_event": ["Go_To_Town", "Quest_3", "Town"]
+        }
+    ]
+}

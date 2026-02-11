@@ -1,0 +1,18 @@
+{
+    "dialogue": [
+        {
+            "speaker": "Bibi",
+            "text": "Ayo, sebelum jemuran Bibi kotor",
+            "options": [
+                {
+                    "text": "Sebentar ya Bibi, aku ingin mencari sesuatu dulu",
+                    "next": ""
+                },
+                {
+                    "text": "Aku sudah siap!",
+                    "quest": "Quests/Day_4_Quest"
+                }
+            ]
+        }
+    ]
+}

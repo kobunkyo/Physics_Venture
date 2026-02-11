@@ -1,0 +1,10 @@
+{
+    "dialogue": [
+        {
+            "speaker": "Gilbert",
+            "text": "*Kira-kira materi apa yang akan diberikan oleh Prof. Andrew?",
+            "add_achived_event": ["Trivia", "Quest_2"],
+            "remove_achived_event": ["Go_To_Lab", "Quest_1"]
+        }
+    ]
+}

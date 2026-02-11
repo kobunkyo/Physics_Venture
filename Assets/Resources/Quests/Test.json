@@ -1,0 +1,29 @@
+{
+    "quest_type": "pulley",
+    "quest_list": [
+        {
+            "title": "Miringkan ke kanan",
+            "condition": {
+                "type": "direction",
+                "operator": ">",
+                "value": 0
+            }
+        },
+        {
+            "title": "Tambahkan 2 barrel",
+            "condition": {
+                "type": "objects",
+                "operator": "includes",
+                "value_array": ["Box"]
+            }
+        }
+    ],
+    "objects": ["Iron", "Barrel","Barrel", "Cabinet", "Box", "ForceToRight", "Friction", "ForceToRight", "ForceToRight" ],
+    "predefine_objects": [ "Box" ],
+    "hint": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec est lacus, hendrerit sed tortor a, sollicitudin laoreet purus. Aliquam pellentesque turpis ex, vel volutpat magna lacinia at. Sed pharetra mattis neque vel rhoncus. Donec dignissim ex purus, at ornare ipsum tristique vitae. Mauris placerat, velit a ornare finibus, ante lectus euismod sapien, eu consectetur lectus orci eget felis. Nullam nulla odio, efficitur quis ipsum ac, ultricies faucibus augue. Donec dignissim turpis lorem, non imperdiet magna pharetra sed. Cras ac eleifend elit. Suspendisse risus lacus, bibendum eget tortor vel, pretium tempus dui. Sed quis neque non nunc consectetur lacinia. Sed ultricies erat at mauris pretium aliquet vitae et sem. Nunc eget dignissim massa, sit amet congue nisl. Phasellus quis fermentum erat. Cras efficitur, leo eget facilisis elementum, sem dolor eleifend ante, in ullamcorper erat risus vitae tortor. Nunc interdum felis purus, ut iaculis ex cursus nec. Integer sit amet dolor vel lectus tincidunt tempus. Donec in velit erat. Curabitur eget nibh quis nibh facilisis ultrices ut sit amet leo. Pellentesque vel tortor blandit, volutpat justo nec, faucibus odio. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse a odio eu leo imperdiet efficitur a at nisl. Cras id pellentesque mauris. Phasellus consectetur condimentum mauris, a laoreet ipsum gravida non. Praesent tincidunt massa in metus aliquam gravida. Integer sed dolor sed nisl condimentum feugiat. Nullam at lacinia eros. Nunc condimentum a neque id consequat. Aliquam ultrices ipsum orci, eu maximus ante tempus quis. Proin sit amet accumsan purus. Sed aliquam tortor vitae libero tincidunt, vel ultrices ante molestie. Nulla facilisi. Suspendisse sit amet mollis nisi. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Suspendisse nec orci ac sem consectetur placerat. Pellentesque vulputate quam a ligula ullamcorper, eu interdum nunc interdum. Integer scelerisque sodales odio, eget aliquet urna varius in. In interdum ligula justo, eu vestibulum leo finibus vitae. In vitae viverra erat. Sed ut lacus sed velit laoreet dapibus in id leo. Vestibulum leo nisl, rutrum nec hendrerit et, aliquam et lectus. Sed in elit vel purus aliquam dictum. Donec egestas lacus augue, vitae luctus dolor commodo sed. Suspendisse sed lorem justo. Donec gravida urna sit amet risus dapibus, ac porttitor erat euismod. Donec eu consequat libero. Aliquam erat volutpat. Vivamus auctor fermentum congue. Cras vulputate nisl lorem, nec pulvinar augue pellentesque eu. Suspendisse metus ante, sodales sit amet euismod faucibus, gravida ac metus. Integer neque tortor, auctor in metus eget, rhoncus cursus felis. Cras a aliquam lorem. Cras quis ornare velit. Nulla tempor, turpis eu sagittis iaculis, orci neque iaculis nunc, id tincidunt mi justo facilisis dolor. Vivamus et turpis elementum elit aliquam luctus ac vitae leo. Nullam dui ligula, imperdiet at finibus eu, lobortis tempor ex. Aenean feugiat dui ut eros hendrerit, eget porttitor purus pretium. Donec viverra nibh a elit cursus efficitur. Integer quis ullamcorper nulla. Sed rutrum rhoncus leo. Curabitur pretium est vitae orci pretium sagittis. Vestibulum dui urna, elementum eu lacus sed, aliquet sagittis dolor.",
+    "result": {
+        "add_achived_event": ["Test_Event_1"],
+        "remove_achived_event": [],
+        "play_dialogue": "Dialogues/TestDialogue2"
+    }
+}

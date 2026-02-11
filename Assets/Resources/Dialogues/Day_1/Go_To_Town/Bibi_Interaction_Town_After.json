@@ -1,0 +1,24 @@
+{
+    "dialogue": [
+        {
+            "speaker": "Bibi Aunnt",
+            "text": "Terima kasih ya, Gilbert."
+        },
+        {
+            "speaker": "Gilbert",
+            "text": "Iya, sama-sama."
+        },
+        {
+            "speaker": "Bibi Aunnt",
+            "text": "Ini barang yang dibutuhkan Andrew"
+        },
+        {
+            "speaker": "Gilbert",
+            "text": "Terima kasih, Bibi!",
+            "add_achived_event": ["Quest_4", "Go_To_Home"],
+            "remove_achived_event": ["Quest_3", "Go_To_Town"]
+            
+        }
+        
+    ]
+}

@@ -1,0 +1,14 @@
+{
+    "dialogue": [
+        {
+            "speaker": "Gilbert",
+            "text": "Sekarang Prof. Andrew sudah menyelesaikan mesinnya."
+        },
+        {
+            "speaker": "Gilbert",
+            "text": "Aku ingin melihatnya sekarang!",
+            "remove_achived_event": ["Go_To_Town", "Block_To_Town", "Quest_1", "Quest_2"],
+            "add_achived_event": ["Epilogue"]
+        }
+    ]
+}

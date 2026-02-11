@@ -1,0 +1,10 @@
+{
+    "dialogue": [
+        {
+            "speaker": "Gilbert",
+            "text": "*Aku akan bertanya kepada Prof. Andrew terlebih dahulu tentang tugas yang harus aku lakukan.",
+            "add_achived_event": ["Trivia", "Quest_2"],
+            "remove_achived_event": ["Go_To_Lab", "Quest_1"]
+        }
+    ]
+}

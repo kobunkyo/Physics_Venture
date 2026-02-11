@@ -1,0 +1,14 @@
+{
+    "dialogue": [
+        {
+            "speaker": "Gilbert",
+            "text": "*Sepertinya Bibi Aunnt sedang menjemur sesuatu."
+        },
+        {
+            "speaker": "Gilbert",
+            "text": "*Aku harus segera mencarinya",
+            "remove_achived_event": ["Town"],
+            "set_time": 1
+        }
+    ]
+}

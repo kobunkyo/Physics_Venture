@@ -1,0 +1,10 @@
+{
+    "dialogue": [
+        {
+            "speaker": "Gilbert",
+            "text": "Sekarang aku akan mencari bahan-bahan yang diperlukan!",
+            "remove_achived_event": ["Town"],
+            "set_time": 1
+        }
+    ]
+}

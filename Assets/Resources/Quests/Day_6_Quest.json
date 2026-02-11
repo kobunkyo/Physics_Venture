@@ -1,0 +1,21 @@
+{
+    "quest_type": "pulley",
+    "quest_list": [
+        {
+            "title": "Buatlah benda pada katrol menjadi terangkat",
+            "condition": {
+                "type": "direction",
+                "operator": ">",
+                "value": 0
+            }
+        }
+    ],
+    "friction_modifier": 0,
+    "objects": [ "ForceToDown30N", "ForceToDown30N", "ForceToDown10N", "ForceToDown10N", "ForceToDown5N", "ForceToDown5N" ],
+    "predefine_objects": [ "Barrel10Kg" ],
+    "hint": "Gambar tersebut adalah sebuah katrol ganda. Katrol ganda akan mengurangi gaya yang dibutuhkan untuk menarik beban sebesar 50% atau setengah dari benda yang ingin diangkat.",
+    "result": {
+        "remove_achived_event": ["Idle_Quest"],
+        "play_dialogue": "Dialogues/Day_6/Go_To_Town/Uncle_Interaction_Town_After"
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "dialogue": [
+        {
+            "speaker": "BBB",
+            "text": "Hello! How are you today?"
+        },
+        {
+            "speaker": "CCCC",
+            "text": "I'm doing well, thank you! And you?",
+            "add_achived_event": ["Andrew_Interaction_Lab_After"]
+        },
+        {
+            "end_of_day": true
+        }
+    ]
+}

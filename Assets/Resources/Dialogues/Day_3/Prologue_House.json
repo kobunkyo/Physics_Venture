@@ -1,0 +1,14 @@
+{
+    "dialogue": [
+        {
+            "speaker": "Gilbert",
+            "text": "Aku harus melengkapi bagian-bagian yang diminta Prof. Andrew!",
+            "remove_achived_event": ["Go_To_Lab", "Go_To_Home", "Go_To_Town", "Block_To_Town", "Trivia"]
+        },
+        {
+            "speaker": "Gilbert",
+            "text": "Aku harus segera berangkat sekarang!",
+            "add_achived_event": ["Block_To_Town", "Quest_1"]
+        }
+    ]
+}

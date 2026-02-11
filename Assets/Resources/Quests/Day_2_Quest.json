@@ -1,0 +1,36 @@
+{
+    "quest_type": "cart",
+    "quest_list": [
+        {
+            "title": "Gambarkan arah jika gerobak di tarik",
+            "condition": {
+                "type": "objects",
+                "operator": "includes",
+                "value_array": ["Force 10N"]
+            }
+        },
+        {
+            "title": "Masukan total gaya geseknya sebanyak 60N",
+            "condition": {
+                "type": "friction",
+                "operator": "==",
+                "value": 60.00
+            }
+        },
+        {
+            "title": "Buat gerobak bisa bergerak jika di tarik",
+            "condition": {
+                "type": "force",
+                "operator": ">",
+                "value": 0
+            }
+        }
+    ],
+    "objects": [ "Wood Log", "Wood Log", "Wood Log", "Wood Log", "Wood Log", "Wood Log", "ForceToLeft_10", "ForceToLeft_10", "ForceToLeft_20", "ForceToLeft_30", "ForceToRight_10", "ForceToRight_10", "ForceToRight_20", "ForceToRight_30"],
+    "predefine_objects": [],
+    "hint": "Ingat bahwa gaya normal adalah massa dikalikan dengan percepatan gravitasi. Asumsikan percepatan gravitasi adalah 10 m/s^2.\nGaya gesek adalah gaya normal dikalikan dengan nilai dari koefisien gesek. Koefisien gesek disini adalah 0,3.",
+    "result": {
+        "remove_achived_event": ["Idle_Quest"],
+        "play_dialogue": "Dialogues/Day_2/Go_To_Town/Ivy_Interaction_Town_After"
+    }
+}

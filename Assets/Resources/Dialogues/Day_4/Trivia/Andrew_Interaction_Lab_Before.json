@@ -1,0 +1,54 @@
+{
+    "dialogue": [
+        {
+            "speaker": "Prof. Andrew",
+            "text": "Halo, cuacanya kurang bagus ya, Gilbert."
+        },
+        {
+            "speaker": "Prof. Andrew",
+            "text": "Walaupun cuaca yang kurang bagus, saya mau mengajari kamu tentang konsep kesetimbangan"
+        },
+        {
+            "speaker": "Gilbert",
+            "text": "Kesetimbangan? Bukannya keseimbangan, Prof?"
+        },
+        {
+            "speaker": "Prof. Andrew",
+            "text": "Sebenarnya sama saja. Beberapa yang menyebutnya kesetimbangan ada juga yang menyebutnya keseimbangan."
+        },
+        {
+            "speaker": "Prof. Andrew",
+            "text": "Istilah itu tidak terlalu berpengaruh. Mari kita belajar konsepnya terutama pada jungkat-jungkit."
+        },
+        {
+            "speaker": "Gilbert",
+            "text": "Baik, Prof."
+        },
+        {
+            "speaker": "Prof. Andrew",
+            "text": "Pada prinsipnya, benda bisa seimbang ketika massa kedua benda dan jarak dari benda ke titik pusat. Prinsip ini akan berguna untuk jungkat-jungkit atau garis lurus."
+        },
+        {
+            "speaker": "Gilbert",
+            "text": "Kalau massa dari benda berbeda bagaimana Prof? Apakah bisa seimbang juga?"
+        },
+        {
+            "speaker": "Prof. Andrew",
+            "text": "Jawaban singkatnya bisa. Caranya benda yang memiliki massa lebih berat harus didekatkan ke titik pusat dari jungkat-jungkit. Oleh karena itu, kesetimbangan atau keseimbangan ini akan diformulakan m1 x L1 = m2 x L2."
+        },
+        {
+            "speaker": "Prof. Andrew",
+            "text": "Ya, itu saja sih."
+        },
+        {
+            "speaker": "Gilbert",
+            "text": "Baik, Prof. Aku cukup paham"
+        },
+        {
+            "speaker": "Prof. Andrew",
+            "text": "Baiklah, saya dengar-dengar Bibi Aunnt sedang menjemur sesuatu karena darurat, mungkin kamu coba periksa keadaannya beliau.",
+            "remove_achived_event": ["Trivia", "Quest_2"],
+            "add_achived_event": ["Go_To_Town", "Quest_3", "Town"]
+        }
+    ]
+}

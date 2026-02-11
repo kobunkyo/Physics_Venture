@@ -1,0 +1,10 @@
+{
+    "dialogue": [
+        {
+            "speaker": "Thomas",
+            "text": "Ayo kita pergi! Cuacanya kurang bagus, sepertinya.",
+            "remove_achived_event": ["Block_To_Town", "Quest_1"],
+            "add_achived_event": ["Go_To_Lab", "Quest_2"]
+        }
+    ]
+}

@@ -1,0 +1,20 @@
+{
+    "quest_type": "seesaw",
+    "quest_list": [
+        {
+            "title": "Buatlah papan seimbang agar mengetahui informasi dari massa benda tersebut",
+            "condition": {
+                "type": "direction",
+                "operator": "==",
+                "value": 0
+            }
+        }
+    ],
+    "objects": [ "Weight1Kg" ],
+    "predefine_objects": [ null, null, "Box3Kg" ],
+    "hint": "Pada prinsip kesetimbangan, massa benda A dengan jarak dari benda A terhadap titik tumpu harus memiliki nilai yang sama dengan massa benda B dengan jarak dari benda B terhadap titik tumpu (M1 x L1 = M2 x L2)",
+    "result": {
+        "remove_achived_event": ["Idle_Quest"],
+        "play_dialogue": "Dialogues/Day_5/Go_To_Town/Ivy_Interaction_Town_After"
+    }
+}

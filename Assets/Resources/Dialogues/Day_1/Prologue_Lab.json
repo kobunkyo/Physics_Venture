@@ -1,0 +1,50 @@
+{
+    "dialogue": [
+        {
+            "speaker": "Thomas",
+            "text": "Halo, Prof!"
+        },
+        {
+            "speaker": "Prof. Andrew",
+            "text": "Halo! Saya kira kamu akan terlambat. Hahahaha!"
+        },
+        {
+            "speaker": "Thomas",
+            "text": "Hampir terlambat, tetapi masih ada waktu kan. Hahahaha!"
+        },
+        {
+            "speaker": "Prof. Andrew",
+            "text": "Wah! Gilbert. Tumben kamu ikut ke sini."
+        },
+        {
+            "speaker": "Thomas",
+            "text": "Iya, dia bilang mau lihat-lihat lab."
+        },
+        {
+            "speaker": "Prof. Andrew",
+            "text": "Boleh-boleh. Kalau kamu mau lihat-lihat silahkan ya! Oiya, Gilbert!"
+        },
+        {
+            "speaker": "Gilbert",
+            "text": "Iya, Prof?"
+        },
+        {
+            "speaker": "Prof. Andrew",
+            "text": "Jadi, saya minta kamu kumpulkan barang-barang selama enam hari ini"
+        },
+        {
+            "speaker": "Gilbert",
+            "text": "Siap, Prof!"
+        },
+        {
+            "speaker": "Prof. Andrew",
+            "text": "Sebelum kamu pergi, saya akan memberitahu tugas harianmu sehingga kamu harus berbicara dulu kepadaku setiap harinya."
+        },
+        {
+            "speaker": "Gilbert",
+            "text": "Terima kasih, Prof!",
+            "add_achived_event": ["Trivia", "Quest_2"],
+            "remove_achived_event": ["Go_To_Lab", "Quest_1"]
+        }
+    ]
+}

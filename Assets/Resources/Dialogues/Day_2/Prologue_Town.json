@@ -1,0 +1,14 @@
+{
+    "dialogue": [
+        {
+            "speaker": "Gilbert",
+            "text": "Aku harus mencari Ibu."
+        },
+        {
+            "speaker": "Gilbert",
+            "text": "Ibu bilang dia ada di hutan untuk mengambil kayu.",
+            "remove_achived_event": ["Town"],
+            "set_time": 1
+        }
+    ]
+}

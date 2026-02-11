@@ -1,0 +1,30 @@
+{
+    "dialogue": [
+        {
+            "speaker": "Prof. Andrew",
+            "text": "Benar sekali! Gaya gesek adalah gaya yang tercipta saat benda itu diam dan juga saat kamu mencoba mendorongnya. Biasanya arahnya berlawanan dengan gaya/force yang kita berikan!"
+        },
+        {
+            "speaker": "Gilbert",
+            "text": "Masih ada lagi, Prof?"
+        },
+        {
+            "speaker": "Prof. Andrew",
+            "text": "Terakhir, kenapa kita tidak bisa mendorong atau menarik tembok atau pohon besar meskipun kita sudah pakai semua tenaga kita?"
+        },
+        {
+            "speaker":"Gilbert",
+            "text": "*Sepertinya aku pernah dengar teori ini. Oiya, aku tahu!",
+            "options": [
+                {
+                    "text": "Karena pohon memberikan gaya/force yang berlawan dari apa yang kita lakukan.",
+                    "next": "Dialogues/Day_1/Trivia/Andrew_Interaction_Lab_Trivia_3"
+                },
+                {
+                    "text": "Yang pasti karena ada gaya/force yang diberikan dari benda itu ke kita!",
+                    "next": "Dialogues/Day_1/Trivia/Andrew_Interaction_Lab_Trivia_3"
+                }
+            ]
+        }
+    ]
+}

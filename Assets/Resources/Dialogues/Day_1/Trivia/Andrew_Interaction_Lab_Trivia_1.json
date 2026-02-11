@@ -1,0 +1,42 @@
+{
+    "dialogue": [
+        {
+            "speaker": "Prof. Andrew",
+            "text": "Jawaban yang bagus!"
+        },
+        {
+            "speaker": "Prof. Andrew",
+            "text": "Selanjutnya, jika percepatan/akselerasinya tidak ada, apakah ada gaya/force yang dikeluarkan?"
+        },
+        {
+            "speaker": "Gilbert",
+            "text": "Ah gampang itu! Dalam teorinya Newton, gaya/force pasti berhubungan dengan percepatan/akselerasi. Jadi, kalau ada percepatan/akselerasi pasti akan ada gaya/force yang terjadi!"
+        },
+        {
+            "speaker":"Prof. Andrew",
+            "text": "Bagus, bagus! Kamu ternyata sudah paham ya tentang Hukum Newton 1 dan 2."
+        },
+        {
+            "speaker":"Prof. Andrew",
+            "text": "Saya akan ingatkan kembali bahwa Hukum Newton 1 menyatakan jika benda tidak diberi percepatan atau kecepatannya konstan, maka benda itu tidak memiliki gaya."
+        },
+        {
+            "speaker":"Prof. Andrew",
+            "text": "Hukum Newton 1 menyatakan jika benda diberi percepatan atau kecepatannya berubah, maka benda itu memiliki atau telah diberikan gaya."
+        },
+        {
+            "speaker":"Prof. Andrew",
+            "text": "Pertanyaan kedua. Kenapa kita tidak bisa mendorong sebuah benda yang berat, misalnya kotak dengan massa 30Kg, tetapi saat di permukaan yang licin itu mudah sekali seperti benda itu tidak ada massa?",
+            "options": [
+                {
+                    "text": "Jawaban gampangnya adalah karena gaya gesek!",
+                    "next": "Dialogues/Day_1/Trivia/Andrew_Interaction_Lab_Trivia_2"
+                },
+                {
+                    "text": "Pastinya karena gaya gesek yang bikin kita susah mendorong atau menarik kotak itu.",
+                    "next": "Dialogues/Day_1/Trivia/Andrew_Interaction_Lab_Trivia_2"
+                }
+            ]
+        }
+    ]
+}
